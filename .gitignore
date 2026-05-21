@@ -1,0 +1,43 @@
+# Binaries
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace file
+go.work
+go.work.sum
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.agents
+
+# Sensitive files
+session.txt
+session_file.txt
+*_session.txt
+.env
+.env.*
+dev.env
+grafana-session.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+coverage.txt
+coverage.html
+*.prof
+tests/logsv2/processed_logs_*
+completed_investigations/
+.claude
+dev.env
